@@ -1,0 +1,6 @@
+target/
+*.log
+_*.log
+.idea/
+*.iml
+.scannerwork/
